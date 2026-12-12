@@ -102,7 +102,7 @@ I work with data cleaning, data analysis, visualization, dashboard development, 
 
 ## 🤝 Connect With Me
 
-- GitHub: https://github.com/YOUR-USERNAME
+- GitHub: https://github.com/mamudulhasan0021/
 - LinkedIn: https://www.linkedin.com/in/mamudul0021/
 - Email: mamudul.hasan0021@gmail.com
 ---
